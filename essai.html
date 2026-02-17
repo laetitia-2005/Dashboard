@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard galerie</title>
+    <link rel="stylesheet" href="./librerie/css/bootstrap.css">
+     <link rel="stylesheet" href="./librerie/css/bootstrap.min.css">
+     <link rel="stylesheet" href="./bootstrap-icons/bootstrap-icons.css">
+     <style>
+          body{
+               background-color: #f4f6f9;
+          }
+          .sidebar{
+               height: 100vh;
+               background: linear-gradient(180deg, #2c3e50, #1a252f);
+          }
+          .sidebar .nav-link:hover {
+               background-color: rgba (255,255,255,0.1);
+               border-radius: 5px;
+          }
+          .card{
+               border: none;
+               border-radius: 15px;
+               box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+          }
+          .card-icon{
+               font-size: 30px;
+               opacity: 0.7;
+          }
+          canvas{
+               height: 300px;
+          }
+     </style>
+</head>
+<body>
+     <!-- .........navbar......... -->
+      <nav class="navbar navbar-dark bg-dark d-md-none">
+          <div class="container-fluid">
+               <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarmenu">
+                    <span class="navbar-toggler-icon"> </span>
+               
+               </button>
+               <span class="navbar-brand">Galerie</span>
+          </div>
+
+      </nav>
+      <div class="container-fluid">
+          <div class="row">
+               <!-- .....sidebar...... -->
+             <nav id="sidebarmenu" class="col-md-3 col-lg-2 d-md-block collapse sidebar p-3">
+                    <h4 class="text-white text-center mb-4">Galerie</h4>
+               <ul class="nav flex-column">
+                    <li class="nav-item">
+                    <a  class="nav-link active" href="#"><i class="bi bi-speedometer2"></i>Dashboard</a>
+                    </li>
+
+                     <li class="nav-item">
+                    <a  class="nav-link " href="#"><i class="bi bi-person"></i>Artistes</a>
+                    </li>U
+
+                     <li class="nav-item">
+                    <a class="nav-link " href="#"><i class="bi bi-calendar-event"></i>Expositions</a>
+                    </li>
+               </ul>
+            </nav>
+            <!-- ........main..... -->
+             <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 mt-4">
+               <h2 class="mb-4">Tableau de Bord</h2>
+               <!-- ......cartes..... -->
+                <div class="row g-4">
+                    <div class="col-md-3">
+                         <div class="card bg-primary text-white p-3">
+                              <div class="d-flex justify-content-between"> 
+                                   <div>
+                                        <h6>OEuvres</h6>
+                                        <h3>120</h3>
+                                   </div>
+                                   <i class="bi bi-brush card-icon"></i>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="col-md-3">
+                         <div class="card bg-success text-white p-3">
+                              <div class="d-flex justify-content-between"> 
+                                   <div>
+                                        <h6>Artistes</h6>
+                                        <h3>35</h3>
+                                   </div>
+                                   <i class="bi bi-person card-icon"></i>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="col-md-3">
+                         <div class="card bg-warning text-white p-3">
+                              <div class="d-flex justify-content-between"> 
+                                   <div>
+                                        <h6>Expositions</h6>
+                                        <h3>8</h3>
+                                   </div>
+                                   <i class="bi bi-calendar-event card-icon"></i>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="col-md-3">
+                         <div class="card bg-danger text-white p-3">
+                              <div class="d-flex justify-content-between"> 
+                                   <div>
+                                        <h6>Ventes</h6>
+                                        <h3>45</h3>
+                                   </div>
+                                   <i class="bi bi-cash-stack card-icon"></i>
+                              </div>
+                         </div>
+                    </div>
+
+                </div>
+                <!-- ........tableau...... -->
+                 <div class="card mt-5 p-3">
+                    <div class="d-flex justify-content-between mb-3">
+                         <h5>Liste des oeuvres</h5>
+                         <button class="btn btn-primary btn-sm"><i class="bi bi-plus">Ajouter</i></button>
+                    </div>
+                    
+                    <div class="table-responsive">
+                         <table class="table table-hover align-middle">
+                              <thead class="table-dark">
+                                   <tr>
+                                        <th>Titre</th>
+                                        <th>Artiste</th>
+                                        <th>Prix</th>
+                                        <th>Statut</th>
+                                        <th>Actions</th>
+                                   </tr>
+                              </thead>
+                              <tbody>
+                                   <tr>
+                                        <td>La lumiere</td>
+                                        <td>Jean Dupont</td>
+                                        <td>5000§</td>
+                                        <td><span class="badge bg-success">Disponible</span></td>
+                                        <td> <button class=" btn btn-sm btn-warning"><i class="bi bi-pencil"></i></button>
+                                             <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button>
+                                        </td>
+                                       
+                                   </tr>
+
+                                    <tr>
+                                        <td>Reve Bleu</td>
+                                        <td>Marie Paul</td>
+                                        <td>7500§</td>
+                                        <td><span class="badge bg-danger">vendue</span></td>
+                                        <td> <button class=" btn btn-sm btn-warning"><i class="bi bi-pencil"></i></button>
+                                             <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button>
+                                        </td>
+                                       
+                                   </tr>
+
+                              </tbody>
+                         </table>
+                    </div>
+                 </div>
+
+
+
+                 
+
+                 <!-- ..............graphique..............
+                  <div class="card mt-5 p-4">
+                    <h5 class="mb-3">Statistique des ventes</h5>
+                    <canvas id="saleschart"></canvas>
+                  </div>
+
+             </main>
+
+
+          </div>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+     document.addEventListener("DOMContentLoaded", function (){
+
+    
+     const ctx=document.getElementById('saleschart');
+     console.log(ctx);
+
+     new Chart (ctx, {
+          type:'line' ,
+          data:{
+               labels:[ 'jan','fev','mar','avr','mai'] ,
+               datasets:[{
+                    label:'ventes' ,
+                    data:[5, 10 ,8 ,15 ,12] ,
+                    bordercolor:'#0d6efd',
+                    backgroundcolor:'rgba(13,110,253,0.2)',
+                    fill: true ,
+                    tension: 0.4
+               }]
+          }
+     });
+      })
+    </script> -->
+
+     <!-- <script src="./librerie/js/bootstrap.js"></script>  -->
+     <script src="./librerie/js/bootstrap.bundle.min.js"></script>
+     
+</body>
+</html>
